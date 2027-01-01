@@ -1,0 +1,68 @@
+applemusic-web
+Copyright (C) 2026 the applemusic-web contributors
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License along
+with this program. If not, see <https://www.gnu.org/licenses/>.
+
+The AGPL-3.0 licence was chosen because this project embeds
+`@applemusic-like-lyrics/*`, which is licensed under AGPL-3.0-only.
+
+
+================================================================================
+Third-party components
+================================================================================
+
+1. applemusic-like-lyrics
+   https://github.com/amll-dev/applemusic-like-lyrics
+   Licence: AGPL-3.0-only
+   Used as: the lyric player (`@applemusic-like-lyrics/react`, `@applemusic-like-lyrics/core`)
+   and the TTML parser (`@applemusic-like-lyrics/ttml`).
+   The fluid background renderer is built on PixiJS.
+
+2. PixiJS
+   https://github.com/pixijs/pixijs
+   Licence: MIT
+   Used as: the peer dependency that powers AMLL's background renderer.
+   Packages: @pixi/app, @pixi/core, @pixi/display, @pixi/sprite,
+             @pixi/filter-blur, @pixi/filter-bulge-pinch, @pixi/filter-color-matrix
+
+3. Mengobs/MusicPlayer
+   https://github.com/Mengobs/MusicPlayer
+   Licence: MIT
+   Used as: a design reference for the two-column "now playing" layout, the
+   staggered scrolling-lyrics motion, and the four-quadrant dominant-colour
+   extraction used as the palette fallback.
+   Its `TestAudio/` audio files are NOT used — they carry separate copyrights.
+
+   Copyright (C) 2022 Mengobs
+
+4. AMLL TTML database
+   https://github.com/amll-dev/amll-ttml-db
+   Licence: CC0-1.0 (public domain dedication)
+   Used as: the source of word-timed TTML lyrics, fetched on demand per track.
+
+5. Apple Music catalog / playback services
+   Accessed through Apple's own public web endpoints. No Apple code, MusicKit
+   JS, or audio content is redistributed by this project. MusicKit JS is
+   explicitly *not* bundled: its licence forbids re-hosting.
+
+
+================================================================================
+Notices required by the AGPL
+================================================================================
+
+If you modify this program and let users interact with it remotely through a
+computer network, you must offer those users the opportunity to receive the
+Corresponding Source of your modified version.
+
+The Corresponding Source of this program is the repository that contains it,
+together with the contents of the `web/src` and `server/src` directories.
